@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This project is based on apinanaivot/IKEA-3D-Model-Download-Button
-(https://github.com/apinanaivot/IKEA-3D-Model-Download-Button), which states no
-license. The MIT terms above apply to the additions made in this repository;
-the original portions remain the property of their author and the attribution
-is provided as a courtesy credit.
